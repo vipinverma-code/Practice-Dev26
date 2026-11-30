@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+
+}
+
+.container{
+    display: grid;
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px;
+    background-color: pink;
+}
+
+.First{
+    background-color: orange;
+}
+
+.Second{
+    background-color:yellow;
+}
