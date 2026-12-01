@@ -11,9 +11,16 @@ body{
 
 .container{
     display: grid;
-    grid-template-rows: 200px 200px;
-    grid-template-columns: 200px 200px;
-    background-color: pink;
+    /* grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px; */
+    /* here we use fr (fraction) so that rows and columns take width and height dynamically , we don't have to update width and height manually */
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    background-color: rgb(12, 97, 150);
+    padding: 10px;
+    gap: 10px;
+    height: 400px;
+    width: 400px;
 }
 
 .First{
@@ -22,4 +29,13 @@ body{
 
 .Second{
     background-color:yellow;
+}
+
+.Third{
+    background-color: red;
+
+}
+
+.Fourth{
+    background-color: blueviolet;
 }

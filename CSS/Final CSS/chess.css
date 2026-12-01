@@ -1,0 +1,31 @@
+/* mujhe body ke center me 1 box chaiye uska background color white ho aur uske andar ek box aur chaiye jisme chessbox ho so ynha per body parent ka kaam kregi */
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+   
+}
+
+.container{
+    height: 600px;
+    width: 800px;
+    display: grid;
+    background-color: white;
+    grid-template-rows: repeat(8,1fr);
+    grid-template-columns: repeat(8,1fr);
+  
+
+}
+
+
+.white{
+    background-color: white;
+}
+
+.brown{
+    background-color: brown;
+}
+
