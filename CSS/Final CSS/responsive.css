@@ -1,0 +1,62 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* desktop approach */
+
+/* desktop */
+
+/* .container{
+    height: 300px;
+    width: 300px;
+    font-size: 50px;
+    background-color: aqua;
+} */
+
+
+/* tablet */
+/* @media screen and (max-width:900px){
+    .container{
+        background-color: green;
+    }
+} */
+
+
+/* mobile */
+
+/* @media screen and (max-width:600px){
+    .container{
+        background-color:pink;
+    }
+} */
+
+
+
+/* mobile utility approach */
+
+
+.container{
+    height: 300px;
+    width: 300px;
+    font-size: 50px;
+    background-color: aqua;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:600px){
+    .container{
+        background-color: orange;
+        font-size: 60px;
+    }
+}
+
+
+@media screen and (min-width:900px){
+    .container{
+        background-color: green;
+        font-size: 80px;
+    }
+}
