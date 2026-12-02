@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    padding: 20px;
+    position: relative;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    animation-name: hover;
+    animation-duration: 2s;
+    position: absolute;
+}
+
+@keyframes hover{
+    from{
+        background-color: white;
+       
+    }
+     to{
+
+         background-color: blue;
+     }
+}
