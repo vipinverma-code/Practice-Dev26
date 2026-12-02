@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 400px;
+    width: 600px;
+    background-color: rgb(26, 154, 189);
+    /* overflow: hidden; */
+    /* overflow: visible; */
+    /* overflow: auto; */
+
+    overflow: scroll;
+
+}
+
+body{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
