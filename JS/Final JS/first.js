@@ -1,0 +1,1 @@
+console.log("Detach and do everything which requires for that goal which i have to set for my self ");
