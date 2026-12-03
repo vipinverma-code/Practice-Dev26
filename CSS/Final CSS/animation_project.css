@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    height:200px;
+    width: 800px;
+    background-color: chartreuse;
+    margin: 15px;
+    padding: 20px;
+    overflow: hidden;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    padding-top: 20px;
+}
+
+p{
+    animation: slide 5s ease-in-out 1s infinite forwards running;
+}
+
+@keyframes slide{
+    from{
+       margin-left: 100%;
+    }
+
+    to{
+        margin-left: -70%;
+    }
+}
+
+
+
+/* ynha per margin-left 100% ya 70% hai vo parent container ki width ke  according hoga */
+
+/* here white-space: nowrap property forces text to stay on a single line */
+
+
+

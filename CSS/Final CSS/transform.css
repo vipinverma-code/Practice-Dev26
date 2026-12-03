@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    perspective: 800px;
+
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(223, 155, 108);
+    /* margin: 5px; */
+    cursor: pointer;
+    transition: all 3s linear;
+    /* transform: translate(200px,250px); */
+    /* transform: rotate(30deg); */
+    /* transform: skew(20deg); */
+    
+}
+
+.box:hover{
+    /* background-color: rgb(132, 132, 183);
+    width: 200px;
+    height: 150px; */
+    /* transform: scale(2); */
+
+    transform: translateZ(200px);
+
+}

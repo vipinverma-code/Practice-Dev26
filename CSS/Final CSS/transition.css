@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    /* transition-property: background-color; */
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: linear;
+    transition-delay: 1s; */
+
+    /* transition shorthand property */
+
+    transition: all 2s linear 1s;
+}
+
+.box:hover{
+    /* background-color: rgb(140, 140, 223); */
+     background-color: pink;
+    height: 150px;
+    width: 200px;
+ 
+}
+
+
+/* Note:- difference between transition and animation 
+transition allows to change an element from one state to another state. 
+transition needs a trigger movement or needs to an action like hover .box
+animation works automatically it has multiple keyframes.
+
+*/

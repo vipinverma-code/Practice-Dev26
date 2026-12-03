@@ -7,8 +7,8 @@
 body{
     background-color: black;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    /* justify-content: center;
+    align-items: center; */
     height: 100vh;
 }
 
@@ -18,21 +18,28 @@ body{
 }
 
 .box{
-    width: 200px;
-    height: 200px;
+    width: 150px;
+    height: 150px;
     background-color: white;
     animation-name: hover;
     animation-duration: 2s;
+    animation-iteration-count: 3;
+    /* animation-iteration-count: infinite; */
+    animation-direction: alternate;
+
     position: absolute;
 }
 
 @keyframes hover{
     from{
         background-color: white;
+        top: 10px;
+        left: 10px;
        
     }
      to{
-
+        top: 10px;
+        left: 500px;
          background-color: blue;
      }
 }
