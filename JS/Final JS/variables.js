@@ -59,10 +59,7 @@ console.log(a);
 
 // let keyword has a block scope.
 
-
-
 // data types
-
 // number
 
 
