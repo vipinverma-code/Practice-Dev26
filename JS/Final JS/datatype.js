@@ -91,6 +91,29 @@ let array=[15,35,45,60,90];
 array[0]=20;
 console.log(array);
 
+// object
+
+let object1={
+    name:"Vipin Verma",
+    profession:"Software Developer and Digital Expert",
+}
+
+object1.name="Vipin Bro";
+console.log(object1);
+
+
+
+
+let obj={
+    name:"Mohan",
+    age:20
+}
+
+let obj2 = obj;
+obj2.name="Rohan";
+console.log(obj);
+
+// here data is pass by reference , ynha obj1,obj2 same memory allocation ko refer kr rhein honge.
 
 
 
