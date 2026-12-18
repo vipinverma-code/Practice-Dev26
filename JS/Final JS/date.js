@@ -25,4 +25,4 @@ console.log(dates.toString());
 // it returns the value in milliseconds.
 // 1796756549551 Timestamp
 
-console
+
