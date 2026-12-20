@@ -99,4 +99,23 @@ const array3=[...array1,...array2];
 console.log(array3);
 
 
+// Conversion of Array to String
+
+const names=["Alice","Bob","Charlie"];
+console.log(names.toString());
+
+// conversion of string to array.
+
+// const data="I am becoming developer soon!";
+// console.log(data.split(""));
+
+// join opration is used to join the data.
+// it returns a string.
+console.log(names.join(" ,"));
+
+
+
+
+
+
 
