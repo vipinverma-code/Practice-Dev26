@@ -23,3 +23,27 @@ console.log(newarr);
 
 
 // Deleting Elements in Array
+
+
+
+// use of break keyword
+
+// for(let i=0; i<=5; i++){
+//     if(i==4){
+//         break;
+//     }
+//     console.log(i);
+// }
+
+// exit the loop immediately.
+
+// continue
+
+for(let i=1; i<=4;i++){
+    if(i==2){
+        continue;
+    }
+    console.log(i);
+}
+
+// skip this iteration.
